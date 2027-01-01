@@ -1,6 +1,6 @@
 # ResQLink 🆘 
 
-**ResQLink** is a dual-layered emergency response system built during a 24-hour hackathon. It bridges high-speed mobile alerts with localized ESP32 mesh communication.
+**ResQLink** is a dual-layered emergency response system built for environmental hazards. It bridges high-speed mobile alerts with localized ESP32 mesh communication.
 
 ## Core Concept
 When standard networks fail or speed is critical, **ResQLink** uses:
